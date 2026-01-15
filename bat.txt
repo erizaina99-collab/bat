@@ -1,0 +1,112 @@
+const nivel0 = {
+  titulo: "Nivel 0 – Búsqueda bibliográfica sobre prevalencia de HTA",
+  preguntas: [
+    {
+      p: "Antes de analizar los datos de mi consulta, quiero saber qué se ha publicado sobre la prevalencia de HTA. ¿Qué debo hacer primero?",
+      o: [
+        "Definir una pregunta clara sobre prevalencia de HTA",
+        "Calcular directamente la prevalencia de mi consulta",
+        "Comparar mis datos con otros centros"
+      ],
+      c: 0,
+      fc: "Correcto. Toda investigación comienza con una pregunta bien formulada.",
+      fi: "El análisis de datos viene después de conocer la evidencia existente."
+    },
+    {
+      p: "Si busco artículos sobre prevalencia de HTA en Atención Primaria, ¿qué combinación de términos es más adecuada?",
+      o: [
+        "Hypertension AND prevalence AND primary care",
+        "Hypertension AND drugs",
+        "Blood pressure AND ICU"
+      ],
+      c: 0,
+      fc: "Correcto. Estos términos se ajustan al objetivo de prevalencia.",
+      fi: "Estos términos no buscan prevalencia poblacional."
+    },
+    {
+      p: "Para comparar mis resultados con la literatura, debo priorizar estudios realizados en:",
+      o: [
+        "Atención Primaria",
+        "Hospitales terciarios",
+        "Unidades de cuidados intensivos"
+      ],
+      c: 0,
+      fc: "Correcto. La población debe ser comparable a la de tu consulta.",
+      fi: "El entorno hospitalario no refleja población general."
+    },
+    {
+      p: "En un estudio de prevalencia de HTA, ¿qué aspecto metodológico es clave revisar?",
+      o: [
+        "Cómo se define y mide la HTA",
+        "El nombre de los autores",
+        "El país solamente"
+      ],
+      c: 0,
+      fc: "Correcto. La definición de HTA condiciona la prevalencia.",
+      fi: "La autoría no garantiza calidad metodológica."
+    },
+    {
+      p: "La revisión bibliográfica me permite:",
+      o: [
+        "Contextualizar la prevalencia encontrada en mi consulta",
+        "Cambiar mis datos",
+        "Evitar el análisis estadístico"
+      ],
+      c: 0,
+      fc: "Correcto. La evidencia ayuda a interpretar los resultados locales.",
+      fi: "La revisión no sustituye el análisis."
+    },
+    {
+      p: "Los estudios más adecuados para estimar prevalencia de HTA son:",
+      o: [
+        "Estudios transversales",
+        "Ensayos clínicos",
+        "Casos y controles"
+      ],
+      c: 0,
+      fc: "Correcto. Los estudios transversales miden prevalencia.",
+      fi: "Estos diseños no estiman prevalencia."
+    },
+    {
+      p: "Si la prevalencia publicada es distinta a la de mi consulta, puede deberse a:",
+      o: [
+        "Diferencias poblacionales",
+        "Errores obligatorios",
+        "Datos falsos"
+      ],
+      c: 0,
+      fc: "Correcto. Edad, sexo y contexto influyen en la prevalencia.",
+      fi: "No implica errores automáticamente."
+    },
+    {
+      p: "Las guías clínicas incluyen datos de prevalencia para:",
+      o: [
+        "Dimensionar el problema de salud",
+        "Diagnosticar pacientes",
+        "Prescribir fármacos"
+      ],
+      c: 0,
+      fc: "Correcto. La prevalencia orienta planificación sanitaria.",
+      fi: "Las guías no sustituyen la clínica."
+    },
+    {
+      p: "Una buena búsqueda bibliográfica debe ser:",
+      o: [
+        "Reproducible y documentada",
+        "Rápida y sin filtros",
+        "Basada en intuición"
+      ],
+      c: 0,
+      fc: "Correcto. La reproducibilidad garantiza calidad científica.",
+      fi: "La intuición no es suficiente."
+    },
+    {
+      p: "Para la Comisión de Formación, este nivel garantiza:",
+      o: [
+        "Rigor científico previo al análisis de datos",
+        "Resultados iguales a la literatura",
+        "Ausencia de evaluación"
+      ],
+      c: 0,
+      fc: "Correcto. La formación se basa en evidencia.",
+      fi: "La evaluación sigue siendo
